@@ -15,11 +15,12 @@
 
 ---
 
-## Installable APK (GitHub Release)
+## Installable APK
 
-Download and install the signed APK directly on any Solana Seeker, Android device, or Android Emulator with Fake Wallet:
+Download and install the compiled, signed APK directly on any Solana Seeker, Android device, or Android Emulator with Fake Wallet:
 
-- **[Download `SeekerShield-v1.0.0.apk` from GitHub Releases](https://github.com/Otniel959/seekershield-solana-mobile/releases/latest)**
+- **[Direct Download: `SeekerShield-v1.0.0.apk` (13 MB)](https://github.com/Otniel959/seekershield-solana-mobile/raw/main/releases/SeekerShield-v1.0.0.apk)**
+- **[View Release `v1.0.0` on GitHub](https://github.com/Otniel959/seekershield-solana-mobile/releases/tag/v1.0.0)**
 
 ---
 
