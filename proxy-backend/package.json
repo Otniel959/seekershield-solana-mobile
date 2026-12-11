@@ -1,0 +1,13 @@
+{
+  "name": "seekershield-proxy",
+  "version": "1.0.0",
+  "description": "Zero-key-in-APK CoinGecko + Solana RPC proxy backend for SeekerShield Android app",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

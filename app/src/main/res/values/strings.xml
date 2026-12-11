@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SeekerShield</string>
+    <string name="widget_name">SeekerShield Live Watchlist</string>
+    <string name="widget_description">Live Solana &amp; long-tail token prices powered by CoinGecko API</string>
+</resources>
